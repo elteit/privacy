@@ -1,2 +1,3 @@
-# privacy
+# Privacy
+
 Elte privacy policy

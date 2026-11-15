@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Elettronica Lucchi Telecomunicazioni di Lucchi Moreno</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1d1d1f; --bg:#ffffff; --muted:#6e6e73; --line:#d2d2d7; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#f5f5f7; --bg:#1c1c1e; --muted:#a1a1a6; --line:#3a3a3c; } }
+  body { font-family:-apple-system,'Helvetica Neue',Helvetica,Arial,sans-serif; color:var(--fg); background:var(--bg); line-height:1.6; max-width:820px; margin:0 auto; padding:1.2em; }
+  h1 { font-size:1.7em; margin-bottom:.2em; }
+  h2 { font-size:1.2em; margin-top:2em; border-bottom:1px solid var(--line); padding-bottom:.25em; }
+  .meta { color:var(--muted); font-size:.9em; }
+  .scroll { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; min-width:560px; font-size:.95em; }
+  th, td { border:1px solid var(--line); padding:.5em .6em; text-align:left; vertical-align:top; }
+  th { background:rgba(128,128,128,.12); }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="meta">Applies to all applications and digital services provided by Elettronica Lucchi Telecomunicazioni di Lucchi Moreno<br>
+Effective date: 14 November 2026 · Last updated: 15 November 2026</p>
+
+<p>This Privacy Policy applies to all applications and digital services provided by Elettronica Lucchi Telecomunicazioni di Lucchi Moreno ("ELTE"). It describes common practices and the enterprise application currently in use. If another application processes data differently, its additional information must be provided in the application or in a supplemental notice. This Policy is intended to be read in accordance with Regulation (EU) 2016/679 ("GDPR") and applicable Italian data protection law.</p>
+
+<h2>1. Data Controller</h2>
+<p><strong>Elettronica Lucchi Telecomunicazioni di Lucchi Moreno</strong> ("ELTE"), at Via E. Mattei 37/C, 30020 Marcon (Venice), Italy, VAT No. IT00906600275, is the controller for personal data it processes for its own purposes. For personal data contained in a customer's company system, the company operating that system determines the purposes of access and use and is generally the relevant controller; ELTE's role, if it processes that data on the company's behalf, depends on the actual service and contractual arrangements.<br>
+Telephone: <a href="tel:+390415951525">+39 041 595 1525</a><br>
+Fax: +39 041 595 1552<br>
+Privacy contact: <a href="mailto:dev@elte.it">dev@elte.it</a>. Requests concerning data in a company's system should be directed to that company or its administrator. Requests concerning data processed by ELTE may be sent to the email or postal address above.</p>
+
+<h2>2. Personal Data We Process</h2>
+<p>In Momentum Companion App, the user enters the address of the company server to connect to, signs in using an account created by the company, and views data made available by that company. This involves:</p>
+<ul>
+  <li>the server address entered by the user;</li>
+  <li>login credentials and authentication information, which are retained on the customer's self-hosted server;</li>
+  <li>company business data returned by the selected server and displayed in the application; the current app's business data does not contain personal data.</li>
+</ul>
+<p>The app stores the server address and an authentication token in iOS secure storage; it does not store the password there. These are cleared when the user logs out or changes server. The token expires after a few minutes. Company business data, which does not contain personal data, is stored locally in SQLite and cleared on logout or server change.</p>
+<p>OpenTelemetry is used for technical monitoring. Technical metrics and server-related URLs and logs are sent to the customer's self-hosted monitoring infrastructure. IP addresses, usernames, and other identifiers are excluded or masked; credentials and company data are excluded from this telemetry. ELTE technicians may access the customer's infrastructure to view anonymous telemetry. ELTE does not retain it on its own systems. Any customer-specific change to telemetry is made only upon that customer's explicit request and applies to that customer's application target. Other ELTE applications may process different data; any additional categories must be described in the relevant supplemental notice.</p>
+
+<h2>3. Data Processed by Each Application</h2>
+<p>Momentum Companion App connects to the self-hosted company server address entered by the user. After the user signs in with an account created by the company, it displays the company data made available by that server.</p>
+<div class="scroll">
+<table>
+  <thead>
+    <tr><th>Application</th><th>Data processed</th><th>Purposes</th><th>Third-party services</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Momentum Companion App</td><td>Server address and authentication token; credentials retained on the customer's server; company business data stored locally; technical metrics, server-related URLs and logs with identifiers excluded or masked</td><td>Connect to the selected company server, authenticate the user, display company data, and monitor the application/server</td><td>The customer's self-hosted server and monitoring infrastructure. ELTE technicians may access anonymous telemetry on that infrastructure.</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>4. Purposes and Legal Bases</h2>
+<p>For the current enterprise application, the purposes described are connecting to the selected company server, authenticating the user, and displaying the company's data.</p>
+<div class="scroll">
+<table>
+  <thead>
+    <tr><th>Purpose</th><th>Legal basis (GDPR)</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Connection, authentication, and display of company data</td><td>The legal basis depends on the relationship between the user and the company, the purpose of the company's system, and ELTE's role under its arrangements with the company. The company must identify the applicable basis for its processing; ELTE must identify the basis for any processing it performs as controller.</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Entering a valid server address and signing in are necessary to connect to the relevant company system. The user cannot access that system through the application without them.</p>
+
+<h2>5. Recipients of Data</h2>
+<p>For Momentum Companion App, the user-selected company server receives the connection and authentication request, retains the credentials, and supplies the company data shown in the application. OpenTelemetry monitoring data is sent to the customer's self-hosted monitoring infrastructure. Credentials and company data are excluded from that telemetry, and IP addresses, usernames, and other identifiers are excluded or masked. ELTE technicians may access the anonymous telemetry on the customer's infrastructure, but ELTE does not retain it on its own systems. Customer-specific changes to telemetry are made only at the customer's explicit request and apply to that customer's application target. No other third-party analytics, advertising, crash reporting, or push notification services have been identified.</p>
+
+<h2>6. Transfers Outside the European Economic Area</h2>
+<p>Each customer self-hosts its server and monitoring infrastructure, so the location of company data and OpenTelemetry data depends on that customer's hosting location. The customer should determine whether its infrastructure is outside the European Economic Area (EEA) and apply the required safeguards. ELTE is responsible for providing transfer information for any separate processing it carries out.</p>
+
+<h2>7. Retention</h2>
+<p>For data handled by the selected company server, including retention periods or criteria, consult the company's privacy notice, available in the app after selecting the server. If you need further information, contact the company or its administrator.</p>
+<ul>
+  <li><strong>Company data, user accounts, and credentials:</strong> retained on the customer's self-hosted server; consult the company's privacy notice for its retention practices.</li>
+  <li><strong>OpenTelemetry metrics, URLs, and logs:</strong> retained in the customer's self-hosted monitoring infrastructure; consult the company for its retention practices.</li>
+  <li><strong>Local server address and authentication token:</strong> stored in iOS secure storage and cleared on logout or server change; the token expires after a few minutes. Whether secure storage is cleared on uninstall has not been confirmed.</li>
+  <li><strong>Local company business data:</strong> stored in SQLite and cleared on logout or server change.</li>
+  <li><strong>Data needed to comply with legal obligations:</strong> for the period required by the applicable law.</li>
+  <li><strong>Data processed on the basis of consent:</strong> until consent is withdrawn, subject to any applicable legal retention requirement.</li>
+</ul>
+<p>Where no statutory retention requirement applies, the controller must specify the periods or criteria used to determine them and delete or anonymise data when it is no longer needed.</p>
+
+<h2>8. Your Rights</h2>
+<p>At any time you may exercise the rights set out in Arts. 15–22 GDPR:</p>
+<ul>
+  <li>access your data and obtain a copy of it;</li>
+  <li>rectify inaccurate data or complete incomplete data;</li>
+  <li>erasure ("right to be forgotten"), in the cases provided for by law;</li>
+  <li>restriction of processing;</li>
+  <li>data portability, for processing based on contract or consent;</li>
+  <li>object to processing based on legitimate interests;</li>
+  <li>withdraw consent, without affecting the lawfulness of processing carried out before withdrawal.</li>
+</ul>
+<p>For data held in a company's system, contact that company or its administrator. For personal data processed by ELTE as controller, requests may be sent to <a href="mailto:dev@elte.it">dev@elte.it</a> or in writing to Elettronica Lucchi Telecomunicazioni di Lucchi Moreno, Via E. Mattei 37/C, 30020 Marcon (Venice), Italy. The controller replies within one month of receipt, extendable in complex cases as provided by law.</p>
+<p>You also have the right to lodge a complaint with the <strong>Italian Data Protection Authority (Garante per la protezione dei dati personali)</strong> (www.garanteprivacy.it) or with the supervisory authority of your country of residence.</p>
+
+<h2>9. Account Deletion</h2>
+<p>Momentum Companion App does not create user accounts. The company creates and manages the accounts for its system; contact the company or its administrator to request account and data deletion. Deleting or disabling an account does not necessarily delete company records held in the company's system. Any account or deletion features in other ELTE applications will be described in their supplemental notices.</p>
+
+<h2>10. Uninstalling the Application</h2>
+<p>Uninstalling the enterprise application removes it from the device but does not delete the user's company account or company data held on the selected server. Contact the company or its administrator to manage the account or request deletion of data in that system. Uninstalling other applications may have different effects, which will be described in their supplemental notices.</p>
+
+<h2>11. Children</h2>
+<p>The current application is intended for users authorised by the customer company to access its system. The customer's organisation determines who may receive an account and must establish any age restrictions and safeguards relevant to its use of the application. Any ELTE application intended for children will have a specific notice describing the applicable safeguards.</p>
+
+<h2>12. Security</h2>
+<p>ELTE and each customer company must apply appropriate technical and organisational measures to the processing for which they are responsible. Momentum Companion App requires HTTPS for connections to the company server and stores the server address and authentication token in iOS secure storage. Credentials are retained on the customer's server; IP addresses, usernames, and other identifiers in OpenTelemetry data are excluded or masked. Personal data breaches must be handled in accordance with Arts. 33 and 34 GDPR by the controller responsible for the affected processing.</p>
+
+<h2>13. Tracking</h2>
+<p>Momentum Companion App uses OpenTelemetry for technical monitoring as described above. No advertising or other analytics services have been identified for the app. Any tracking technologies added to an ELTE application, and, where required, how consent can be given or withdrawn, must be described in the relevant application notice.</p>
+
+<h2>14. Changes to This Policy</h2>
+<p>This policy may be updated when applications, features, or processing change. The version in force is the one published at this address, showing the date of the last update. Material changes will be communicated where required by law. Applications with materially different processing will be accompanied by additional privacy information.</p>
+
+<h2>15. Contact</h2>
+<p>For any question about the processing of personal data:<br>
+Elettronica Lucchi Telecomunicazioni di Lucchi Moreno<br>
+Via E. Mattei 37/C, 30020 Marcon (Venice), Italy<br>
+Telephone: <a href="tel:+390415951525">+39 041 595 1525</a><br>
+Email: <a href="mailto:dev@elte.it">dev@elte.it</a><br>
+Fax: +39 041 595 1552<br>
+VAT No.: IT00906600275</p>
+
+</body>
+</html>
